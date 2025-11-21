@@ -1,0 +1,1 @@
+I created the initial design of my personal portfolio website using Lovable AI, which generated the base HTML and CSS structure. After that, I manually updated the content of the portfolio and made minor CSS adjustments to improve layout, styling, and responsiveness.
